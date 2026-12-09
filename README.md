@@ -1,5 +1,6 @@
 # 💫 About Me:
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi%2C+I%E2%80%99m+Akash+a+CS+student+" alt="Typing SVG" /></a>
+
 I’m passionate about coding, web development, and learning how things work under the hood.Building frontend projects using HTML, CSS, JavaScript and improving problem-solving skills through JAVA & DSA basics.<br>Beginner-friendly web development projects, open-source contributions, and college-level tech ideas.<br>Data Structures & Algorithms, clean project architecture, and writing better optimized code.<br>JAVA and starting DSA step by step.<br>Web dev basics, C fundamentals, college tech projects, or how I’m balancing coding with college life <br>I enjoy coding late at night and learning new tech by building projects instead of just watching tutorials.
 
 
